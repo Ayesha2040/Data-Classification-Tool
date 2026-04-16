@@ -1,0 +1,37 @@
+Client Co Information Security Policy
+Document Reference: Client Co-ISP-v3.2
+Classification: Internal
+Effective Date: 1 January 2026
+Owner: IT Governance Division
+
+1. INCIDENT RESPONSE
+All security incidents must be reported within 1 hour of detection to the IT Security team.
+The IT Security team can be contacted via security@clientco.ae or +971-4-555-1234.
+Escalation path: L1 Support > IT Security Lead > Chief Information Security Officer.
+
+2. ACCESS CONTROL
+All systems must enforce role-based access control (RBAC).
+Administrative access requires multi-factor authentication (MFA).
+Access reviews must be conducted quarterly by each department head.
+Privileged accounts must be reviewed monthly by IT Security.
+
+3. NETWORK SECURITY
+Firewall rules must be updated within 24 hours of any vulnerability disclosure.
+All external-facing services must be behind a web application firewall (WAF).
+Network segmentation must isolate production, development, and corporate environments.
+Intrusion detection systems must be monitored 24/7 by the SOC.
+
+4. DATA PROTECTION
+All data classified as Confidential or above must be encrypted at rest and in transit.
+USB storage devices are prohibited on all corporate endpoints.
+Data loss prevention (DLP) policies must be enabled on all email and cloud storage.
+
+5. BUSINESS CONTINUITY
+Business continuity plans must be tested annually.
+Disaster recovery procedures must achieve RTO of 4 hours for critical systems.
+Backup integrity must be verified monthly.
+
+6. SECURITY AWARENESS
+All employees must complete annual security awareness training.
+Phishing simulation exercises must be conducted quarterly.
+Results must be reported to the Risk Committee.

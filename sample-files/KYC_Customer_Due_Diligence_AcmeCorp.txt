@@ -1,0 +1,70 @@
+CUSTOMER DUE DILIGENCE REPORT
+Prepared by: Client Co Compliance Department
+Date: 15 March 2026
+Reference: CDD-2026-00147
+
+CLIENT DETAILS
+Entity Name: Acme Trading International LLC
+Trade Licence: DED-456789
+Registered Address: PO Box 12345, Dubai, UAE
+
+BENEFICIAL OWNERSHIP
+Beneficial Owner 1:
+  Name: Mohammed Ibrahim Al-Rashid
+  Emirates ID: 784-1975-8234567-1
+  Passport: P8765432 (UAE)
+  Nationality: UAE
+  Shareholding: 60%
+
+Beneficial Owner 2:
+  Name: Khalid bin Ahmed Al-Maktoum
+  Emirates ID: 784-1980-9123456-3
+  Passport: P6543210 (UAE)
+  Nationality: UAE
+  Shareholding: 40%
+
+PEP SCREENING
+Result: CLEAR
+Both beneficial owners screened against:
+- UAE PEP database
+- International PEP lists
+- Senior political figure registries
+No politically exposed persons identified.
+
+SANCTIONS SCREENING
+Result: CLEAR
+Screened against:
+- OFAC Specially Designated Nationals (SDN) list
+- EU consolidated sanctions list
+- UN Security Council sanctions
+- UAE local designated persons list
+No matches found on any watchlist.
+
+SOURCE OF FUNDS VERIFICATION
+Primary source: Commercial trading revenue
+Annual turnover: AED 12,500,000
+Verified through audited financial statements (2024-2025)
+Source of wealth: Family business established 1998
+
+BANKING INFORMATION
+Primary Account:
+  Bank: Emirates NBD
+  IBAN: AE070331234567890123456
+  Average monthly balance: AED 2,500,000
+
+Secondary Account:
+  Bank: HSBC UK
+  IBAN: GB29NWBK60161331926819
+  Purpose: International trade settlements
+
+RISK ASSESSMENT
+Overall Risk Rating: MEDIUM
+- Standard monitoring frequency
+- Annual review required
+- No enhanced due diligence triggers identified
+
+RECOMMENDATION
+Approve onboarding. Standard monitoring controls apply.
+
+Prepared by: Compliance Officer
+Reviewed by: Head of Compliance
